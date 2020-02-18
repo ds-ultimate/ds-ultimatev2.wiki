@@ -19,11 +19,11 @@ Der Text in geschwungen klammern steht für Einstellungsmöglichkeiten diese sin
   * **jpg** / **jpeg**: JPEG-Grafik (verlustbehaftete kompression, dafür etwas kleiner)
   * **base64**: PNG-Grafik, welche zur Verwendung in src tags bei HTML optimiert wurde (siehe [Wikipedia](https://en.wikipedia.org/wiki/Data_URI_scheme))
 
-Die damit erstellten Bilder haben Standardmäßig die Abmessungen 350x140 (WxH) sind andere Abmessungen notwendig so ist dies über eine der Erweiterten URLs möglich:
-https://ds-ultimate/api/picture/{server}-{world}-{type}-{id}-{diagramtype}-w-{width}.{ext}
-https://ds-ultimate/api/picture/{server}-{world}-{type}-{id}-{diagramtype}-h-{height}.{ext}
-https://ds-ultimate/api/picture/{server}-{world}-{type}-{allyID}-{diagramtype}-{width}-{height}.{ext}
+Die damit erstellten Bilder haben Standardmäßig die Abmessungen 350x140 (WxH) sind andere Abmessungen notwendig so ist dies über eine der Erweiterten URLs möglich:  
+https://ds-ultimate/api/picture/{server}-{world}-{type}-{id}-{diagramtype}-w-{width}.{ext}  
+https://ds-ultimate/api/picture/{server}-{world}-{type}-{id}-{diagramtype}-h-{height}.{ext}  
+https://ds-ultimate/api/picture/{server}-{world}-{type}-{allyID}-{diagramtype}-{width}-{height}.{ext}  
 
-Wenn nur die Breite oder die Höhe angegeben ist (die ersten beiden URLs), so wird die andere Abmessung über das Seitenverhältnis von 35/14 berechnet.
-Die Höhe und Breite kann maximal 5000 Pixel betragen (willkürliche Wahl um den Server zu schonen, weil so große Bilder viel Memory beim generieren brauchen).
+Wenn nur die Breite oder die Höhe angegeben ist (die ersten beiden URLs), so wird die andere Abmessung über das Seitenverhältnis von 35/14 berechnet.  
+Die Höhe und Breite kann maximal 5000 Pixel betragen (willkürliche Wahl um den Server zu schonen, weil so große Bilder viel Memory beim generieren brauchen).  
 Es wird empfohlen, dass die Breite mindestens das Doppelte der Höhe ist (damit die Graphen noch halbwegs schön aussehen)
