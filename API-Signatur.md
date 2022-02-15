@@ -4,7 +4,7 @@ Die Bilder sind unter https://ds-ultimate/api/{server}/{world}/signature/{type}/
 
 Der Text in geschwungen klammern steht für Einstellungsmöglichkeiten diese sind:
 * **server**: Sprachkürzel des Servers (z.B. de für https://www.die-staemme.de)
-* **world**: Spielwelt des Servers (z.B. 175 für Welt 175). Bei Sonderwelten (Causal / Speed / ...) gehört der Buchstabe ebenfalls hier dazu (z.B. p12 für Causal 12)
+* **world**: Spielwelt des Servers (z.B. 175 für Welt 175). Bei Sonderwelten (Causal / Speed / ...) muss der interne name des Servers angegeben werden (NICHT der Name von DS) z.B. Die Speed runde 3048 heißt intern s3048 / Die HighPerformance Runde 13 heißt hp13. Diese namen können in den URLs der entsprechenden Welt gefunden werden /{server}/{weltname}/...
 * **type**: Bisher wird nur der Typ **player** unterstützt
   * **player**: die aktuellen Werte und ein Punkteverlauf (der letzten 15 Tage) (Spieler)
   * **playerTop**: Die bestwerte (Spieler)
