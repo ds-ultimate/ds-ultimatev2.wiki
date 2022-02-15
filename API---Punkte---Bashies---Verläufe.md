@@ -1,4 +1,4 @@
-Diese API ist für die ingame Anzeige von Verläufen gedacht und darf, weil sie rechenintensiv ist auch nur dafür verwendet werden.
+Diese API ist für die ingame Anzeige von Verläufen gedacht.
 
 Die Bilder sind unter https://ds-ultimate.de/api/picture/{server}-{world}-{type}-{id}-{diagramtype}.{ext} verfügbar
 
