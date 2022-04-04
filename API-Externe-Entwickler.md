@@ -1,5 +1,7 @@
 Alle hier gelisteten APIs sind für externe Tools gedacht. Um sie benutzen zu können wird ein API-Key benötigt, dafür bitte bei den Admins nachfragen.
 
+!Wichtig! Alle API Endpoints müssem mit dem header `Accept: application/json` abgefragt werden. Ansonsten wird nichtsagender HTML Code zurück gegeben
+
 # Angriffsplaner
 ## Erstellen
 Auf den endpoint `/toolAPI/attackPlanner/create` muss eine POST Request geschickt werden. Die notwendigen Paramter sind:
