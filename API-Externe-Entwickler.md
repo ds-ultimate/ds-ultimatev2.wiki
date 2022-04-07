@@ -21,4 +21,35 @@ Als Rückgabewert bekommt man ein JSON file mit:
 * **id**: Die interne ID des erstellten Angriffsplanes
 * **edit**: Der Bearbeitungslink
 * **show**: Der Ansehenlink
+* **edit_key**: Der Bearbeitungs-key
+* **show_key**: Der Ansehen-key
 
+## Angriffe Hinzufügen
+Auf den endpoint `/toolAPI/attackPlanner/createItems` muss eine POST Request geschickt werden. Die notwendigen Paramter sind:
+* **id**: Die ID des Angriffsplanes
+* **edit_key**: der Bearbeitungs-key dieses Planes
+* **API_KEY**: zur Authentifikation
+* **items**: Siehe erstellen
+
+Als Rückgabewert bekommt man ein JSON File. Aussehen genauso wie bei erstellen
+
+## Alle Angriffe löschen
+Auf den endpoint `/toolAPI/attackPlanner/clear` muss eine POST Request geschickt werden. Die notwendigen Paramter sind:
+* **id**: Die ID des Angriffsplanes
+* **edit_key**: der Bearbeitungs-key dieses Planes
+* **API_KEY**: zur Authentifikation
+
+Als Rückgabewert bekommt man ein JSON file mit:
+* **id**: Die ID des Angriffsplanes
+* **success**: Hier wird aktuell immer true zurück gegeben
+
+
+## Abgelaufene Angriffe löschen
+Auf den endpoint `/toolAPI/attackPlanner/destroyOutdated` muss eine POST Request geschickt werden. Die notwendigen Paramter sind:
+* **id**: Die ID des Angriffsplanes
+* **edit_key**: der Bearbeitungs-key dieses Planes
+* **API_KEY**: zur Authentifikation
+
+Als Rückgabewert bekommt man ein JSON file mit:
+* **id**: Die ID des Angriffsplanes
+* **success**: Hier wird aktuell immer true zurück gegeben
