@@ -15,6 +15,9 @@ Auf den endpoint `/toolAPI/attackPlanner/create` muss eine POST Request geschick
   * **slowest_unit**: Einheiten ID (so wie in Workbench)
   * **arrival_time**: unix timestamp in Sekunden mit Ankunftszeit
   * **type**: ID des Typs (so wie in Workbench)
+  * **support_boost**: Gleitkomma Wert des Unterstützungs boosts - 0 / 0.1 / 0.2 / 0.3 -> andere Werte Produzieren fehler beim bearbeiten, werden allerdings aktuell nicht abgefangen
+  * **tribe_skill**: Gleitkomma Wert des Stammes boosts - 0 bis 0.2 in 0.01 schritten -> andere Werte Produzieren fehler beim bearbeiten, werden allerdings aktuell nicht abgefangen
+  * **ms**: Millisekunden des Angriffes
 
 
 Als Rückgabewert bekommt man ein JSON file mit:
