@@ -7,6 +7,7 @@ Alle hier gelisteten APIs sind für externe Tools gedacht. Um sie benutzen zu k�
 Auf den endpoint `/toolAPI/attackPlanner/create` muss eine POST Request geschickt werden. Die notwendigen Paramter sind:
 * **world**: der name der Welt (z.B. 189, 200, p10). Für sonderwelten muss der name wie er bei uns benutzt wird verwendet werden
 * **server**: der name des Servers (z.B. de, ch)
+* **title**: Titel des Angriffsplans
 * **sitterMode**: ob die Links für eine UV generiert werden sollen (true falls ja, alles andere ist nein)
 * **API_KEY**: zur Authentifikation
 * **items**: Hier muss ein Array von Werten übergeben werden (z.B. mit HTML namen items[0][source]). Das sind die Angriffe die gespeichert werden sollen
