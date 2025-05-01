@@ -19,7 +19,7 @@ Auf den endpoint `/toolAPI/attackPlanner/create` muss eine POST Request geschick
   * **support_boost**: Gleitkomma Wert des Unterstützungs boosts - 0 / 0.1 / 0.2 / 0.3 -> andere Werte Produzieren fehler beim bearbeiten, werden allerdings aktuell nicht abgefangen
   * **tribe_skill**: Gleitkomma Wert des Stammes boosts - 0 bis 0.2 in 0.01 schritten -> andere Werte Produzieren fehler beim bearbeiten, werden allerdings aktuell nicht abgefangen
   * **ms**: Millisekunden des Angriffes
-  * **{unit}**: Anzahl an Einheiten die bei dem Angriff abgeschickt werden sollen (wird wie eine Notiz angezeigt, truppen werden beim Abschicken nicht eingetragen). Für {unit} können alle im Spiel vorhandenen Einheiten eingesetzt werden aktuell sind das: 'spear', 'sword', 'axe', 'archer', 'spy', 'light', 'marcher', 'heavy', 'ram', 'catapult', 'knight', 'snob'. Sollten Einheitennamen fehlen werden diese auf 0 gesetzt.
+  * **{unit}**: Anzahl an Einheiten die bei dem Angriff abgeschickt werden sollen. Für {unit} können alle im Spiel vorhandenen Einheiten eingesetzt werden aktuell sind das: 'spear', 'sword', 'axe', 'archer', 'spy', 'light', 'marcher', 'heavy', 'ram', 'catapult', 'knight', 'snob'. Sollten Einheitennamen fehlen werden diese auf 0 gesetzt.
 
 
 Als Rückgabewert bekommt man ein JSON file mit:
